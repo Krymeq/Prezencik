@@ -1,6 +1,7 @@
 body, html {
   margin: 0;
-  height: 100%;
+  height: 100dvh;
+  background-color: #33dd77;
 }
 
 .main {
@@ -8,7 +9,6 @@ body, html {
   flex-direction: column;
   align-items: center;
   height: 100%;
-  background-color: #33dd77;
   gap: 20px;
 }
 

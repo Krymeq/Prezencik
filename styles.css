@@ -1,0 +1,117 @@
+body, html {
+  margin: 0;
+  height: 100vh;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  background-color: #33dd77;
+  gap: 20px;
+}
+
+.santa {
+  margin-top: 50px;
+  width: 80%;
+  max-width: 400px;
+}
+
+.input-container {
+  border: 3px solid #a855f7;
+  border-radius: 16px;
+  padding: 8px;
+  background-color: turquoise;
+  width: 80%;
+  max-width: 400px;
+  display: flex;
+  gap: 8px;
+}
+
+#nameInput {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  font-size: 16px;
+  color: #34204f;
+  background-color: #fff;
+  border: 2px solid #a855f7;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+#nameInput::placeholder {
+  color: #887b98;
+}
+
+#nameInput:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 3px rgb(124 58 237 / 20%);
+}
+
+#submitButton {
+  padding: 8px 16px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  border: 2px solid #a855f7;
+  border-radius: 6px;
+  color: white;
+  background-color: #c966ff;
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+
+#submitButton:hover {
+  background-color: #a855f7;
+  transform: translateY(-1px);
+}
+
+#submitButton:focus-visible {
+  outline: 3px solid #7c3aed;
+  outline-offset: 3px;
+}
+
+#feedback {
+  display: none;
+  box-sizing: border-box;
+  width: 80%;
+  max-width: 400px;
+  margin: 0;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 3px solid #a855f7;
+  font-family: "Roboto", Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+}
+
+#feedback.is-error,
+#feedback.is-success {
+  display: block;
+}
+
+#feedback.is-error {
+  color: #8f1239;
+  background-color: #ffe4ed;
+  border: 2px solid #fb7185;
+}
+
+#feedback.is-success {
+  color: #17633b;
+  background-color: #dcfce7;
+  border: 2px solid #a855f7;
+}
+
+#feedback a {
+  display: inline-block;
+  margin-top: 6px;
+  color: #6b21a8;
+  font-weight: 700;
+}
+
+#feedback a:hover {
+  color: #4c1d95;
+}
